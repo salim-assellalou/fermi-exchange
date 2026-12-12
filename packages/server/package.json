@@ -1,0 +1,17 @@
+{
+  "name": "@fermi-exchange/server",
+  "version": "0.1.0",
+  "description": "The Fermi Exchange game server, with accounts, the lobby, live tables and ratings.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.ts"
+  },
+  "dependencies": {
+    "ws": "8.23.2"
+  },
+  "devDependencies": {
+    "@types/ws": "8.18.2"
+  }
+}

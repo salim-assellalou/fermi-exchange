@@ -1,0 +1,9 @@
+{
+  "name": "@fermi-exchange/engine",
+  "version": "0.1.0",
+  "description": "The order book and scoring of Fermi Exchange, with the price grid, matching, accounting and settlement.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": "./src/index.ts"
+}

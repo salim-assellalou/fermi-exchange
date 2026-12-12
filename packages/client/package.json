@@ -1,0 +1,24 @@
+{
+  "name": "@fermi-exchange/client",
+  "version": "0.1.0",
+  "description": "Fermi Exchange web app.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "vite": "8.4.2"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "5.3.1",
+    "@fontsource/barlow-semi-condensed": "5.3.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "fermi-exchange",
+  "version": "0.1.0",
+  "description": "Trivia you trade. Every question opens an order book, and positions settle at the answer.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "npm run build -w packages/client && npm run bank",
+    "test": "node --test packages/*/test/*.test.ts",
+    "test:browser": "npm run build && playwright test",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check packages e2e bots playwright.config.ts scripts questions tsconfig.json biome.json",
+    "format": "biome check --write packages e2e bots playwright.config.ts scripts questions tsconfig.json biome.json",
+    "calibrate": "node scripts/calibrate.ts",
+    "bank": "node scripts/build-bank.ts",
+    "report": "node packages/server/src/report.ts",
+    "league": "node packages/league/src/cli.ts --out packages/client/public/league/ladder.json",
+    "start": "node packages/server/src/main.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@playwright/test": "1.65.2",
+    "@types/node": "22.20.7",
+    "typescript": "6.0.3"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}

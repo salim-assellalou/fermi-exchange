@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-10",
+  "seed": 20261202,
+  "tables": 600,
+  "seats": 4,
+  "rows": [
+    {
+      "id": "oracle",
+      "name": "Oracle",
+      "benchmark": true,
+      "rating": 956,
+      "low": 900,
+      "high": 1013,
+      "score": 0.878,
+      "tables": 333,
+      "errors": 0
+    },
+    {
+      "id": "dana",
+      "name": "Dana",
+      "benchmark": true,
+      "rating": 783,
+      "low": 739,
+      "high": 827,
+      "score": 0.705,
+      "tables": 336,
+      "errors": 0
+    },
+    {
+      "id": "sami",
+      "name": "Sami",
+      "benchmark": true,
+      "rating": 665,
+      "low": 622,
+      "high": 702,
+      "score": 0.551,
+      "tables": 366,
+      "errors": 0
+    },
+    {
+      "id": "example-quoter",
+      "name": "example-quoter",
+      "benchmark": false,
+      "rating": 601,
+      "low": 570,
+      "high": 641,
+      "score": 0.461,
+      "tables": 341,
+      "errors": 0
+    },
+    {
+      "id": "tess",
+      "name": "Tess",
+      "benchmark": true,
+      "rating": 581,
+      "low": 544,
+      "high": 621,
+      "score": 0.426,
+      "tables": 329,
+      "errors": 0
+    },
+    {
+      "id": "arno",
+      "name": "Arno",
+      "benchmark": true,
+      "rating": 467,
+      "low": 420,
+      "high": 503,
+      "score": 0.283,
+      "tables": 361,
+      "errors": 0
+    },
+    {
+      "id": "ivy",
+      "name": "Ivy",
+      "benchmark": true,
+      "rating": 400,
+      "low": 400,
+      "high": 400,
+      "score": 0.207,
+      "tables": 334,
+      "errors": 0
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+// Public sample of the question bank. A live server should load its own, larger bank from a
+// file kept out of the repository (see docs/server.md), because anyone can read these answers.
+// `note` is shown when the answer comes out; `approximate` marks figures that sources disagree
+// on; `difficulty` widens the reference bots' error on magnitudes that are unusually hard.
+export interface BankQuestion {
+  id: string;
+  text: string;
+  unit: string;
+  answer: number;
+  note?: string;
+  approximate?: boolean;
+  difficulty?: number;
+  /** Where the figure comes from, for whoever maintains the bank; not sent to players. */
+  source?: string;
+  /** Multiple choice: the options, with `answer` the index of the right one. */
+  options?: string[];
+}
+
+export const SAMPLE_BANK: BankQuestion[] = [
+  {
+    id: "eiffel",
+    text: "Height of the Eiffel Tower, antennas included",
+    unit: "metres",
+    answer: 330,
+    note: "Since a 2022 antenna was added",
+  },
+  { id: "moon", text: "Average distance from the Earth to the Moon", unit: "km", answer: 384400 },
+  { id: "bones", text: "Bones in an adult human skeleton", unit: "bones", answer: 206 },
+  { id: "light", text: "Speed of light in a vacuum", unit: "km per second", answer: 299792 },
+  { id: "everest", text: "Height of Mount Everest above sea level", unit: "metres", answer: 8849 },
+  { id: "earthd", text: "Mean diameter of the Earth", unit: "km", answer: 12742 },
+  { id: "un", text: "Member states of the United Nations", unit: "countries", answer: 193 },
+  { id: "piano", text: "Keys on a standard piano", unit: "keys", answer: 88 },
+  { id: "secyr", text: "Seconds in a 365-day year", unit: "seconds", answer: 31536000 },
+  {
+    id: "nile",
+    text: "Length of the Nile",
+    unit: "km",
+    answer: 6650,
+    note: "The most-cited figure",
+    approximate: true,
+  },
+  { id: "earthm", text: "Mass of the Earth", unit: "kg", answer: 5.972e24, difficulty: 1.3 },
+  {
+    id: "trench",
+    text: "Depth of the Challenger Deep in the Mariana Trench",
+    unit: "metres",
+    answer: 10935,
+    note: "Surveys differ by tens of metres",
+    approximate: true,
+  },
+  { id: "burj", text: "Height of the Burj Khalifa", unit: "metres", answer: 828 },
+  {
+    id: "chesssq",
+    text: "Squares of every size on an 8×8 chessboard",
+    unit: "squares",
+    answer: 204,
+  },
+  {
+    id: "morocco",
+    text: "Population of Morocco",
+    unit: "people",
+    answer: 36828330,
+    note: "2024 census",
+  },
+  {
+    id: "heart",
+    text: "Heartbeats in a day at a steady 70 beats a minute",
+    unit: "beats",
+    answer: 100800,
+  },
+  { id: "sun", text: "Average distance from the Earth to the Sun", unit: "km", answer: 149600000 },
+  { id: "sund", text: "Diameter of the Sun", unit: "km", answer: 1391400 },
+  { id: "elem", text: "Elements in the periodic table", unit: "elements", answer: 118 },
+  {
+    id: "poker",
+    text: "Distinct 5-card hands from a 52-card deck",
+    unit: "hands",
+    answer: 2598960,
+  },
+  {
+    id: "deck",
+    text: "Ways to order a shuffled 52-card deck",
+    unit: "orderings",
+    answer: 8.0658e67,
+    difficulty: 1.6,
+  },
+  { id: "teeth", text: "Teeth in a full adult set", unit: "teeth", answer: 32 },
+  { id: "marathon", text: "Length of a marathon", unit: "metres", answer: 42195 },
+  { id: "pool", text: "Water in an Olympic pool (50 × 25 × 2 m)", unit: "litres", answer: 2500000 },
+  { id: "hryr", text: "Hours in a 365-day year", unit: "hours", answer: 8760 },
+  { id: "equator", text: "Circumference of the Earth at the equator", unit: "km", answer: 40075 },
+  {
+    id: "eiffelm",
+    text: "Total mass of the Eiffel Tower",
+    unit: "tonnes",
+    answer: 10100,
+    note: "The iron frame alone is about 7,300 t",
+    approximate: true,
+  },
+  { id: "sound", text: "Speed of sound in air at 20 °C", unit: "metres per second", answer: 343 },
+  {
+    id: "cells",
+    text: "Cells in an adult human body",
+    unit: "cells",
+    answer: 37200000000000,
+    note: "2013 estimate (Bianconi et al.)",
+    approximate: true,
+    difficulty: 1.3,
+  },
+  {
+    id: "avo",
+    text: "Molecules in one mole (Avogadro’s number)",
+    unit: "molecules",
+    answer: 6.02214076e23,
+    difficulty: 0.8,
+  },
+  {
+    id: "neurons",
+    text: "Neurons in the human brain",
+    unit: "neurons",
+    answer: 86000000000,
+    note: "Commonly cited estimate",
+    approximate: true,
+  },
+  {
+    id: "paris",
+    text: "Population of the city of Paris (city limits only)",
+    unit: "people",
+    answer: 2133111,
+    note: "INSEE, 2021",
+  },
+  {
+    id: "ply",
+    text: "Possible positions after White’s and Black’s first moves in chess",
+    unit: "positions",
+    answer: 400,
+  },
+  {
+    id: "langs",
+    text: "Living languages in the world",
+    unit: "languages",
+    answer: 7164,
+    note: "Ethnologue count",
+    approximate: true,
+  },
+  { id: "ly", text: "Distance light travels in one year", unit: "km", answer: 9461000000000 },
+  { id: "univ", text: "Age of the universe", unit: "years", answer: 13800000000 },
+  { id: "earthage", text: "Age of the Earth", unit: "years", answer: 4540000000 },
+  { id: "euro", text: "Mass of a 1 euro coin", unit: "grams", answer: 7.5 },
+  { id: "burjf", text: "Floors in the Burj Khalifa", unit: "floors", answer: 163 },
+  { id: "seine", text: "Length of the Seine", unit: "km", answer: 777 },
+  { id: "gib", text: "Bytes in a gibibyte (GiB)", unit: "bytes", answer: 1073741824 },
+  { id: "gpt3", text: "Parameters in GPT-3", unit: "parameters", answer: 175000000000 },
+  {
+    id: "gpt3t",
+    text: "Training tokens for GPT-3, per its 2020 paper",
+    unit: "tokens",
+    answer: 300000000000,
+  },
+  { id: "m1", text: "Transistors in Apple’s M1 chip", unit: "transistors", answer: 16000000000 },
+  {
+    id: "h100",
+    text: "Dense BF16 operations per second on one Nvidia H100 SXM",
+    unit: "FLOP/s",
+    answer: 989000000000000,
+    note: "Spec-sheet peak",
+    approximate: true,
+  },
+  { id: "pl", text: "Matches in one Premier League season", unit: "matches", answer: 380 },
+  {
+    id: "messi",
+    text: "Lionel Messi’s goals for FC Barcelona, all competitions",
+    unit: "goals",
+    answer: 672,
+  },
+  {
+    id: "steps",
+    text: "Steps from the ground to the Eiffel Tower’s second floor",
+    unit: "steps",
+    answer: 674,
+  },
+  {
+    id: "champs",
+    text: "Length of the Champs-Élysées",
+    unit: "metres",
+    answer: 1910,
+    note: "About 1.9 km",
+    approximate: true,
+  },
+  {
+    id: "liberty",
+    text: "Height of the Statue of Liberty, ground to torch",
+    unit: "metres",
+    answer: 93,
+  },
+  {
+    id: "world",
+    text: "Population of the world",
+    unit: "people",
+    answer: 8200000000,
+    note: "UN estimate, 2025",
+    approximate: true,
+  },
+  {
+    id: "rubik",
+    text: "Reachable positions of a 3×3×3 Rubik’s cube",
+    unit: "positions",
+    answer: 43252000000000000000,
+    difficulty: 1.4,
+  },
+  {
+    id: "wall",
+    text: "Length of the Great Wall of China, all branches",
+    unit: "km",
+    answer: 21196,
+    note: "2012 national survey",
+  },
+  {
+    id: "bible",
+    text: "Words in the King James Bible",
+    unit: "words",
+    answer: 783137,
+    note: "Counts differ slightly by edition",
+    approximate: true,
+  },
+  {
+    id: "hairs",
+    text: "Hairs on an average human head",
+    unit: "hairs",
+    answer: 100000,
+    note: "Commonly cited average",
+    approximate: true,
+  },
+];

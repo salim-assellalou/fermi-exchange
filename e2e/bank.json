@@ -1,0 +1,72 @@
+[
+  {
+    "id": "capital-test-1",
+    "text": "Length of the Seine, which one?",
+    "unit": "",
+    "options": ["540 km", "777 km", "1,100 km"],
+    "answer": 1,
+    "note": "The Seine is 777 km long."
+  },
+  {
+    "id": "capital-test-2",
+    "text": "Length of the Seine, which one?",
+    "unit": "",
+    "options": ["540 km", "777 km", "1,100 km"],
+    "answer": 1,
+    "note": "The Seine is 777 km long."
+  },
+  {
+    "id": "capital-test-3",
+    "text": "Length of the Seine, which one?",
+    "unit": "",
+    "options": ["540 km", "777 km", "1,100 km"],
+    "answer": 1,
+    "note": "The Seine is 777 km long."
+  },
+  {
+    "id": "capital-test-4",
+    "text": "Length of the Seine, which one?",
+    "unit": "",
+    "options": ["540 km", "777 km", "1,100 km"],
+    "answer": 1,
+    "note": "The Seine is 777 km long."
+  },
+  {
+    "id": "capital-test-5",
+    "text": "Length of the Seine, which one?",
+    "unit": "",
+    "options": ["540 km", "777 km", "1,100 km"],
+    "answer": 1,
+    "note": "The Seine is 777 km long."
+  },
+  {
+    "id": "calc-test-1",
+    "text": "Length of the Seine",
+    "unit": "km",
+    "answer": 777
+  },
+  {
+    "id": "calc-test-2",
+    "text": "Length of the Seine",
+    "unit": "km",
+    "answer": 777
+  },
+  {
+    "id": "calc-test-3",
+    "text": "Length of the Seine",
+    "unit": "km",
+    "answer": 777
+  },
+  {
+    "id": "calc-test-4",
+    "text": "Length of the Seine",
+    "unit": "km",
+    "answer": 777
+  },
+  {
+    "id": "calc-test-5",
+    "text": "Length of the Seine",
+    "unit": "km",
+    "answer": 777
+  }
+]
